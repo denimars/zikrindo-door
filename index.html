@@ -1,1534 +1,238 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Economic Door | Distributor Terbesar Pintu UPVC  di NTB</title>
-  <meta name="description" content="Economic Door adalah distributor terbesar pintu UPVC  di NTB. Kualitas terjamin, harga terjangkau, pengiriman cepat di Lombok dan sekitarnya." />
-
-  <!-- Open Graph / WhatsApp preview -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://economic-door.zikrindo.com/" />
-  <meta property="og:title" content="Economic Door | Distributor Terbesar Pintu UPVC di NTB" />
-  <meta property="og:description" content="Solusi pintu UPVC tahan lama dan harga terjangkau untuk rumah maupun proyek konstruksi Anda. Melayani seluruh Lombok dan sekitarnya." />
-  <meta property="og:image" content="https://economic-door.zikrindo.com/image/hero-web.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:locale" content="id_ID" />
-  <meta property="og:site_name" content="Economic Door" />
-
-  <link rel="icon" type="image/jpeg" href="image/pvc/pvc_icon_64.jpg" />
-  <link rel="apple-touch-icon" href="image/pvc/pvc_icon_64.jpg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    /* ─────────────────────────────────────────────
-       CSS VARIABLES
-    ───────────────────────────────────────────── */
-    :root {
-      --primary:       #1a56db;
-      --primary-dark:  #1240a8;
-      --accent:        #38bdf8;
-      --bg-dark:       #0f1117;
-      --bg-surface:    #181c27;
-      --bg-light:      #f4f7fb;
-      --text-dark:     #1e293b;
-      --text-light:    #e8edf5;
-      --text-muted:    #94a3b8;
-      --gradient-hero: linear-gradient(135deg, #0f1117 0%, #1a2540 100%);
-      --radius:        12px;
-      --transition:    0.3s ease;
-    }
-
-    /* ─────────────────────────────────────────────
-       RESET & BASE
-    ───────────────────────────────────────────── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html { scroll-behavior: smooth; font-size: 16px; overflow-x: hidden; }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background-color: var(--bg-dark);
-      color: var(--text-light);
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      text-rendering: optimizeLegibility;
-      font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
-      font-size: 1rem;
-      line-height: 1.6;
-    }
-
-    h1, h2, h3, h4 {
-      font-family: 'Syne', sans-serif;
-      font-feature-settings: "kern" 1;
-      letter-spacing: -0.02em;
-    }
-
-    a { text-decoration: none; color: inherit; }
-
-    img { max-width: 100%; display: block; }
-
-    /* ─────────────────────────────────────────────
-       UTILITIES
-    ───────────────────────────────────────────── */
-    .container {
-      width: 100%;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    .section-title {
-      font-size: clamp(1.8rem, 4vw, 2.6rem);
-      font-weight: 800;
-      text-align: center;
-      margin-bottom: 0.75rem;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
-    }
-
-    .section-subtitle {
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 1.0rem;
-      font-weight: 400;
-      line-height: 1.7;
-      margin-bottom: 3.5rem;
-      max-width: 560px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    .gradient-text {
-      background: linear-gradient(135deg, #fff, #38bdf8);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    /* Viewport animation classes */
-    .reveal {
-      opacity: 0;
-      transform: translateY(32px);
-      transition: opacity 0.65s ease, transform 0.65s ease;
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* ─────────────────────────────────────────────
-       BUTTONS
-    ───────────────────────────────────────────── */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 14px 28px;
-      border-radius: 50px;
-      font-family: 'Inter', sans-serif;
-      font-size: 0.95rem;
-      font-weight: 600;
-      cursor: pointer;
-      border: 2px solid transparent;
-      transition: all var(--transition);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-    }
-
-    .btn-primary:hover {
-      background: var(--primary-dark);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(26, 86, 219, 0.45);
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: #fff;
-      border-color: rgba(255,255,255,0.4);
-    }
-
-    .btn-outline:hover {
-      background: rgba(255,255,255,0.1);
-      border-color: #fff;
-      transform: translateY(-2px);
-    }
-
-    .btn-wa {
-      background: #25d366;
-      color: #fff;
-    }
-
-    .btn-wa:hover {
-      background: #1daa52;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
-    }
-
-    .btn-tel {
-      background: transparent;
-      color: #fff;
-      border-color: rgba(255,255,255,0.4);
-    }
-
-    .btn-tel:hover {
-      background: rgba(255,255,255,0.1);
-      border-color: #fff;
-      transform: translateY(-2px);
-    }
-
-    /* Ripple */
-    .btn::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: rgba(255,255,255,0.15);
-      border-radius: inherit;
-      opacity: 0;
-      transition: opacity 0.3s;
-    }
-    .btn:active::after { opacity: 1; }
-
-    /* ─────────────────────────────────────────────
-       NAVBAR
-    ───────────────────────────────────────────── */
-    #navbar {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 1000;
-      padding: 18px 0;
-      transition: background var(--transition), box-shadow var(--transition), padding var(--transition);
-    }
-
-    #navbar.scrolled {
-      background: rgba(15, 17, 23, 0.85);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      box-shadow: 0 2px 24px rgba(0,0,0,0.35);
-      padding: 12px 0;
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .nav-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-family: 'Syne', sans-serif;
-      font-weight: 700;
-      font-size: 1.25rem;
-      letter-spacing: -0.5px;
-    }
-
-    .nav-logo-icon {
-      width: 38px;
-      height: 38px;
-      background: var(--primary);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 36px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      color: var(--text-muted);
-      font-size: 0.875rem;
-      font-weight: 500;
-      letter-spacing: 0.01em;
-      transition: color var(--transition);
-    }
-
-    .nav-links a:hover { color: #fff; }
-
-    .nav-cta {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    /* Hamburger */
-    .hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      padding: 4px;
-      background: none;
-      border: none;
-    }
-
-    .hamburger span {
-      display: block;
-      width: 24px;
-      height: 2px;
-      background: #fff;
-      border-radius: 2px;
-      transition: all 0.3s ease;
-    }
-
-    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
-    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-    /* Mobile nav */
-    .mobile-nav {
-      display: none;
-      flex-direction: column;
-      background: rgba(15, 17, 23, 0.98);
-      backdrop-filter: blur(16px);
-      position: fixed;
-      top: 0; left: 0; right: 0; bottom: 0;
-      z-index: 999;
-      padding-top: 80px;
-      align-items: center;
-      gap: 32px;
-      list-style: none;
-    }
-
-    .mobile-nav.open { display: flex; }
-
-    .mobile-nav a {
-      font-family: 'Syne', sans-serif;
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: var(--text-light);
-      transition: color var(--transition);
-    }
-
-    .mobile-nav a:hover { color: var(--accent); }
-
-    /* ─────────────────────────────────────────────
-       HERO SECTION
-    ───────────────────────────────────────────── */
-    #hero {
-      min-height: 100vh;
-      background: #09090c;
-      position: relative;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      padding: 110px 0 80px;
-    }
-
-    /* Diagonal spotlight — lebih hangat, cocok dengan foto abu-putih */
-    .hero-spotlight {
-      position: absolute;
-      top: -200px;
-      right: 20%;
-      width: min(600px, 100vw);
-      height: 1000px;
-      background: linear-gradient(168deg, rgba(100,116,139,0.09) 0%, rgba(148,163,184,0.04) 40%, transparent 65%);
-      transform: rotate(-10deg);
-      transform-origin: top center;
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* Subtle horizontal scan lines */
-    .hero-scanlines {
-      position: absolute;
-      inset: 0;
-      background-image: repeating-linear-gradient(
-        0deg,
-        transparent 0px,
-        transparent 5px,
-        rgba(255,255,255,0.013) 5px,
-        rgba(255,255,255,0.013) 6px
-      );
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* Ghost "DOOR" word in background */
-    .hero-ghost-word {
-      position: absolute;
-      left: -2%;
-      bottom: -6%;
-      font-family: 'Syne', sans-serif;
-      font-weight: 800;
-      font-size: clamp(180px, 22vw, 320px);
-      color: transparent;
-      -webkit-text-stroke: 1px rgba(148,163,184,0.05);
-      letter-spacing: -0.05em;
-      line-height: 1;
-      pointer-events: none;
-      user-select: none;
-      z-index: 0;
-    }
-
-    /* Thin horizontal accent line top-left */
-    .hero-accent-line {
-      position: absolute;
-      top: 0; left: 0;
-      width: 38%;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, rgba(26,86,219,0.5), transparent);
-      z-index: 0;
-    }
-
-    .hero-inner {
-      display: grid;
-      grid-template-columns: 55% 45%;
-      gap: 48px;
-      align-items: center;
-      position: relative;
-      z-index: 1;
-      width: 100%;
-    }
-
-    .hero-content { min-width: 0; overflow: visible; }
-
-    /* Eyebrow line label */
-    .hero-eyebrow {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 28px;
-    }
-
-    .hero-eyebrow-rule {
-      display: block;
-      width: 36px;
-      height: 2px;
-      background: var(--accent);
-      flex-shrink: 0;
-    }
-
-    .hero-eyebrow span {
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent);
-    }
-
-    /* Mixed-scale headline */
-    .hero-title {
-      margin-bottom: 28px;
-      line-height: 1;
-      overflow: visible;
-    }
-
-    .hero-title-xl {
-      display: block;
-      font-size: clamp(1.8rem, 9vw, 4.8rem);
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      line-height: 1.0;
-      background: linear-gradient(150deg, #ffffff 30%, #c8deff 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      overflow: hidden;
-      word-break: break-word;
-      overflow-wrap: break-word;
-    }
-
-    .hero-title-tag {
-      display: inline-block;
-      font-size: clamp(0.7rem, 1.4vw, 0.95rem);
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--accent);
-      padding: 6px 0;
-      margin: 6px 0;
-    }
-
-    .hero-subtitle {
-      font-size: 1rem;
-      color: var(--text-muted);
-      line-height: 1.75;
-      margin-bottom: 36px;
-      max-width: 440px;
-      font-weight: 400;
-    }
-
-    .hero-btns {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      flex-wrap: wrap;
-      margin-bottom: 0;
-    }
-
-    /* Text-arrow secondary CTA */
-    .btn-arrow {
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      transition: color 0.3s ease, gap 0.3s ease;
-      letter-spacing: 0.01em;
-    }
-
-    .btn-arrow:hover {
-      color: #fff;
-      gap: 14px;
-    }
-
-    .btn-arrow svg {
-      transition: transform 0.3s ease;
-    }
-
-    .btn-arrow:hover svg {
-      transform: translateX(4px);
-    }
-
-    /* Inline stats strip */
-    .hero-stats-strip {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 28px;
-      margin-top: 44px;
-      padding-top: 36px;
-      border-top: 1px solid rgba(255,255,255,0.07);
-    }
-
-    .hero-stat-item strong {
-      display: block;
-      font-family: 'Syne', sans-serif;
-      font-size: 1.3rem;
-      font-weight: 800;
-      color: #fff;
-      letter-spacing: -0.03em;
-      line-height: 1.1;
-    }
-
-    .hero-stat-item span {
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      font-weight: 400;
-      letter-spacing: 0.02em;
-    }
-
-    .hero-stat-sep {
-      width: 1px;
-      height: 32px;
-      background: rgba(255,255,255,0.1);
-      flex-shrink: 0;
-    }
-
-    /* ─── Hero image visual ─── */
-    .hero-visual {
-      display: flex;
-      align-items: stretch;
-      justify-content: flex-end;
-      position: relative;
-      margin-right: 0;
-    }
-
-    .hero-img-wrap {
-      position: relative;
-      width: 100%;
-      max-width: 500px;
-      height: min(88vh, 680px);
-      border-radius: 16px 0 0 16px;
-      overflow: hidden;
-      box-shadow:
-        -40px 0 80px rgba(7,9,15,0.7),
-        0 40px 80px rgba(0,0,0,0.5);
-    }
-
-    .hero-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 20%;
-      display: block;
-      filter: brightness(0.88) contrast(1.05) saturate(0.9);
-    }
-
-    /* Left fade — blends image into dark background */
-    .hero-img-wrap::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to right,
-        #07090f 0%,
-        rgba(7,9,15,0.55) 28%,
-        rgba(7,9,15,0.1) 55%,
-        transparent 75%
-      );
-      z-index: 1;
-      pointer-events: none;
-    }
-
-    /* Bottom fade */
-    .hero-img-wrap::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 25%;
-      background: linear-gradient(to top, rgba(7,9,15,0.7) 0%, transparent 100%);
-      z-index: 1;
-      pointer-events: none;
-    }
-
-    /* Quality badge on image */
-    .hero-img-badge {
-      position: absolute;
-      bottom: 28px;
-      right: 24px;
-      z-index: 2;
-      background: rgba(10,12,18,0.85);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 10px;
-      padding: 10px 16px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .hero-img-badge-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #4ade80;
-      flex-shrink: 0;
-      box-shadow: 0 0 8px rgba(74,222,128,0.6);
-    }
-
-    .hero-img-badge span {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text-light);
-      letter-spacing: 0.01em;
-    }
-
-    /* Scroll hint */
-    .hero-scroll {
-      position: absolute;
-      bottom: 28px;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-      z-index: 2;
-    }
-
-    .hero-scroll-bar {
-      width: 1px;
-      height: 48px;
-      background: linear-gradient(180deg, transparent, rgba(56,189,248,0.5));
-      animation: scrollDrop 2s ease-in-out infinite;
-    }
-
-    .hero-scroll-label {
-      font-size: 0.65rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-    }
-
-    @keyframes scrollDrop {
-      0% { opacity: 0; transform: scaleY(0); transform-origin: top; }
-      50% { opacity: 1; transform: scaleY(1); }
-      100% { opacity: 0; transform: scaleY(1); transform-origin: bottom; }
-    }
-
-    /* ─────────────────────────────────────────────
-       WAVE DIVIDER
-    ───────────────────────────────────────────── */
-    .wave-divider {
-      width: 100%;
-      overflow: hidden;
-      line-height: 0;
-      display: block;
-    }
-
-    .wave-divider svg { display: block; width: 100%; }
-
-    /* ─────────────────────────────────────────────
-       STATS SECTION
-    ───────────────────────────────────────────── */
-    #stats {
-      background: var(--bg-surface);
-      padding: 60px 0;
-      overflow: hidden;
-    }
-
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 24px;
-      text-align: center;
-    }
-
-    .stat-card {
-      padding: 28px 20px;
-      border-radius: var(--radius);
-      background: rgba(26, 86, 219, 0.08);
-      border: 1px solid rgba(26, 86, 219, 0.15);
-      transition: transform var(--transition), box-shadow var(--transition);
-    }
-
-    .stat-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 12px 30px rgba(26, 86, 219, 0.2);
-    }
-
-    .stat-number {
-      font-family: 'Syne', sans-serif;
-      font-size: clamp(1.6rem, 6vw, 2.6rem);
-      font-weight: 800;
-      color: var(--accent);
-      display: block;
-      margin-bottom: 8px;
-      letter-spacing: -0.03em;
-      line-height: 1;
-      word-break: break-word;
-    }
-
-    .stat-label {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      font-weight: 500;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    /* ─────────────────────────────────────────────
-       WHY CHOOSE US
-    ───────────────────────────────────────────── */
-    #why {
-      background: var(--bg-light);
-      padding: 90px 0;
-    }
-
-    #why .section-title { color: var(--text-dark); }
-    #why .section-subtitle { color: #64748b; }
-
-    .why-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-
-    .why-card {
-      background: #fff;
-      border-radius: var(--radius);
-      padding: 28px 24px;
-      border: 1px solid #e2e8f0;
-      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
-    }
-
-    .why-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 20px 40px rgba(26, 86, 219, 0.12);
-      border-color: var(--primary);
-    }
-
-    .why-icon {
-      width: 48px;
-      height: 48px;
-      background: rgba(26, 86, 219, 0.08);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.4rem;
-      margin-bottom: 16px;
-    }
-
-    .why-card h3 {
-      font-size: 1.0rem;
-      font-weight: 700;
-      color: var(--text-dark);
-      margin-bottom: 8px;
-      letter-spacing: -0.01em;
-    }
-
-    .why-card p {
-      font-size: 0.9rem;
-      color: #64748b;
-      line-height: 1.65;
-      font-weight: 400;
-    }
-
-    /* ─────────────────────────────────────────────
-       PRODUCTS SECTION
-    ───────────────────────────────────────────── */
-    #products {
-      background: var(--bg-dark);
-      padding: 90px 0;
-    }
-
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-      max-width: 860px;
-      margin: 0 auto;
-    }
-
-    .product-card {
-      background: var(--bg-surface);
-      border-radius: var(--radius);
-      border: 1px solid rgba(255,255,255,0.06);
-      overflow: hidden;
-      transition: transform var(--transition), box-shadow var(--transition);
-    }
-
-    .product-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 20px 40px rgba(26, 86, 219, 0.25);
-    }
-
-    .product-img {
-      width: 100%;
-      aspect-ratio: 3/4;
-      position: relative;
-      overflow: hidden;
-      background: #0f1117;
-    }
-
-    .product-img picture {
-      display: contents;
-    }
-
-    .product-img img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      transition: transform 0.45s ease;
-    }
-
-    .product-card:hover .product-img img {
-      transform: scale(1.04);
-    }
-
-
-    .product-img-bg {
-      width: 100%;
-      height: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-
-    .product-body {
-      padding: 20px;
-    }
-
-    .product-badge {
-      display: inline-block;
-      background: rgba(26, 86, 219, 0.15);
-      color: var(--accent);
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 3px 10px;
-      border-radius: 50px;
-      margin-bottom: 10px;
-      letter-spacing: 0.3px;
-    }
-
-    .product-name {
-      font-size: 1.0rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: var(--text-light);
-      letter-spacing: -0.01em;
-    }
-
-    .product-desc {
-      font-size: 0.875rem;
-      color: var(--text-muted);
-      line-height: 1.6;
-      margin-bottom: 18px;
-      font-weight: 400;
-    }
-
-    .product-card .btn {
-      width: 100%;
-      justify-content: center;
-      padding: 11px 20px;
-      font-size: 0.85rem;
-    }
-
-    /* ─────────────────────────────────────────────
-       CTA SECTION
-    ───────────────────────────────────────────── */
-    #cta {
-      background: linear-gradient(135deg, #1a2540 0%, #0f1117 100%);
-      padding: 100px 0;
-      position: relative;
-      overflow: hidden;
-      text-align: center;
-    }
-
-    #cta::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background-image: radial-gradient(rgba(56,189,248,0.08) 1px, transparent 1px);
-      background-size: 28px 28px;
-    }
-
-    .cta-inner {
-      position: relative;
-      z-index: 1;
-      max-width: 700px;
-      margin: 0 auto;
-    }
-
-    .cta-title {
-      font-size: clamp(1.8rem, 4.5vw, 2.9rem);
-      font-weight: 800;
-      margin-bottom: 18px;
-      letter-spacing: -0.03em;
-      line-height: 1.12;
-    }
-
-    .cta-text {
-      color: var(--text-muted);
-      font-size: 1.0rem;
-      line-height: 1.75;
-      margin-bottom: 44px;
-      font-weight: 400;
-    }
-
-    .cta-btns {
-      display: flex;
-      gap: 16px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    /* ─────────────────────────────────────────────
-       FOOTER
-    ───────────────────────────────────────────── */
-    #footer {
-      background: #08090e;
-      padding: 60px 0 30px;
-      border-top: 1px solid rgba(255,255,255,0.06);
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr;
-      gap: 48px;
-      margin-bottom: 48px;
-    }
-
-    .footer-brand p {
-      color: var(--text-muted);
-      font-size: 0.88rem;
-      line-height: 1.7;
-      margin-top: 14px;
-      max-width: 300px;
-    }
-
-    .footer-title {
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: var(--text-light);
-      margin-bottom: 18px;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-    }
-
-    .footer-links { list-style: none; }
-
-    .footer-links li + li { margin-top: 10px; }
-
-    .footer-links a {
-      color: var(--text-muted);
-      font-size: 0.88rem;
-      transition: color var(--transition);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .footer-links a:hover { color: var(--accent); }
-
-    .footer-bottom {
-      border-top: 1px solid rgba(255,255,255,0.06);
-      padding-top: 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .footer-bottom p {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-    }
-
-    .social-links {
-      display: flex;
-      gap: 12px;
-    }
-
-    .social-link {
-      width: 36px;
-      height: 36px;
-      background: rgba(255,255,255,0.06);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      transition: all var(--transition);
-    }
-
-    .social-link:hover {
-      background: var(--primary);
-      color: #fff;
-      transform: translateY(-3px);
-    }
-
-    /* ─────────────────────────────────────────────
-       RESPONSIVE
-    ───────────────────────────────────────────── */
-    @media (max-width: 1024px) {
-      .why-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (max-width: 768px) {
-      .hero-inner {
-        grid-template-columns: 1fr;
-        text-align: center;
-        gap: 40px;
-        padding-bottom: 60px;
-      }
-
-      .hero-eyebrow { justify-content: center; }
-      .hero-subtitle { margin-left: auto; margin-right: auto; }
-      .hero-btns { justify-content: center; }
-      .hero-stats-strip { justify-content: center; }
-      .hero-visual {
-        order: -1;
-        margin-right: 0;
-        justify-content: center;
-      }
-      .hero-img-wrap {
-        border-radius: 16px;
-        height: min(55vw, 380px);
-        max-width: 100%;
-      }
-      .hero-img-wrap::before {
-        background: linear-gradient(to top,
-          #09090c 0%,
-          rgba(9,9,12,0.2) 30%,
-          transparent 60%
-        );
-      }
-      .hero-ghost-word { display: none; }
-
-      .nav-links, .nav-cta { display: none; }
-      .hamburger { display: flex; }
-
-      .stats-grid { grid-template-columns: repeat(2, 1fr); }
-      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
-    }
-
-    @media (max-width: 480px) {
-      .products-grid { grid-template-columns: 1fr; }
-      .why-grid { grid-template-columns: 1fr; }
-      .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-      .stat-card { padding: 20px 12px; }
-      .stat-label { font-size: 0.7rem; }
-      .hero-stats-strip { gap: 16px; justify-content: center; }
-      .hero-img-wrap { height: 60vw; width: 100%; }
-      .hero-stat-sep { display: none; }
-      .container { padding: 0 16px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toko Kusen UPVC | Distributor Kusen &amp; Pintu UPVC di NTB</title>
+<meta name="description" content="Toko Kusen UPVC adalah distributor terbesar kusen dan pintu UPVC di NTB. Kualitas terjamin, harga terjangkau, pengiriman cepat di Lombok dan sekitarnya.">
+<meta name="theme-color" content="#f3f3f1">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://economic-door.zikrindo.com/">
+<meta property="og:title" content="Toko Kusen UPVC | Distributor Kusen &amp; Pintu UPVC di NTB">
+<meta property="og:description" content="Solusi kusen dan pintu UPVC tahan lama dan harga terjangkau untuk rumah maupun proyek konstruksi Anda. Melayani seluruh Lombok dan sekitarnya.">
+<meta property="og:image" content="https://economic-door.zikrindo.com/image/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Toko Kusen UPVC">
+<link rel="icon" type="image/svg+xml" href="image/favicon.svg">
+<link rel="apple-touch-icon" href="image/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="image/web/kusen.webp">
+<style>
+:root{color-scheme:light;--terang:#f3f3f1;--lantai:#e2e2de;--celah:#cfcfca;--garis:#d6d6d2;--tinta:#17191a;--redup:#54595b;--gerak:cubic-bezier(.22,.7,.16,1);--tepi:max(clamp(20px,4vw,64px),(100vw - 1280px)/2)}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:17px/1.6 Figtree,"Helvetica Neue",Arial,sans-serif;color:var(--tinta);background:#fff;overflow-x:clip}
+a{color:inherit}img,svg{display:block;max-width:100%}ul{list-style:none}
+h1,h2,h3,.stats b{font-weight:600;letter-spacing:-.03em;line-height:1.05}
+h2{font-size:clamp(36px,4.6vw,64px);text-wrap:balance}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.in{margin-inline:var(--tepi)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 30px;border-radius:99px;font-weight:600;text-decoration:none;background:var(--tinta);color:#fff;transition:background .25s}
+.btn:hover,.btn:active{background:#3b4144}.btn:focus-visible{outline-color:var(--tinta)}
+.more{display:inline-flex;align-items:center;min-height:54px;font-weight:600;text-underline-offset:7px;text-decoration-thickness:1px}
+.btns{display:flex;flex-wrap:wrap;gap:10px 28px}
+header{position:fixed;inset:0 0 auto;z-index:10;transition:background .35s}
+header.solid,header.buka{background:#fff}
+header .in{display:flex;align-items:center;gap:32px;min-height:72px}
+.logo{margin-right:auto}.mark{height:44px;width:auto}
+header .mark path:nth-child(1){animation:kepala .9s var(--gerak) backwards}
+header .mark path:nth-child(2){animation:kiri .9s .12s var(--gerak) backwards}
+header .mark path:nth-child(3){animation:kanan .9s .12s var(--gerak) backwards}
+@keyframes kepala{from{transform:translateY(-14px);opacity:0}}@keyframes kiri{from{transform:translate(-8px,10px);opacity:0}}@keyframes kanan{from{transform:translate(8px,10px);opacity:0}}
+nav{display:flex;align-items:center;gap:30px}
+nav a{text-decoration:none;font-weight:500;padding-block:10px;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 7px)/0 1px no-repeat;transition:background-size .35s var(--gerak)}nav a:hover{background-size:100% 1px}
+#menu{display:none;min-height:44px;padding:0 4px 0 16px;border:0;background:none;color:inherit;font:600 17px Figtree,Arial,sans-serif;cursor:pointer}
+.masuk{position:relative;height:270vh;height:270svh}
+.panggung{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--terang)}
+.lantai{position:absolute;inset:0;top:84%;height:110%;background:var(--lantai);transform-origin:0 0}
+.jendela{position:absolute;inset:0;clip-path:inset(100%)}
+.ruang,.ruang img{position:absolute;inset:0;width:100%;height:100%}.ruang img{object-fit:cover;object-position:60% 50%}.ruang{transform:scale(1.18)}
+.pajang{position:absolute;inset:0;--h:min(74svh,680px);--bawah:8svh;display:flex;justify-content:flex-end;align-items:flex-end;gap:calc(var(--h)*.09);padding:0 var(--tepi) var(--bawah)}
+.dinding{position:relative;flex:none;height:var(--h);aspect-ratio:692/1634;transform-origin:0 0;will-change:transform}
+.dinding>img,.daun img{width:100%;height:100%;max-width:none}
+.tetangga{flex:none;height:calc(var(--h)*.975);width:auto;transform-origin:0 0;will-change:transform}
+.lubang{position:absolute;left:9.538%;top:4.774%;width:80.925%;height:95.226%;perspective:1500px;background:linear-gradient(90deg,#0006,#0000 60%)}
+.daun{position:absolute;inset:0;transform-origin:0 50%}
+.daun::after{content:"";position:absolute;inset:0;background:#20262a;opacity:var(--gelap,0)}
+.judul{position:absolute;inset:72px 0 0;display:flex;align-items:center;pointer-events:none}
+.judul>.in>*{max-width:min(44vw,640px);pointer-events:auto}
+h1{font-size:clamp(38px,4.7vw,74px);margin-block:16px 24px;text-wrap:balance}
+.lead{font-size:clamp(18px,1.4vw,21px);line-height:1.5;margin-bottom:32px;color:var(--redup)}.judul .lead{max-width:min(38vw,470px)}
+.judul .in>p:first-child{color:var(--redup)}
+.sampai{position:absolute;inset:0;display:flex;align-items:center}
+.sampai p{font-size:20px;margin-top:20px;max-width:18em}.sampai h2{max-width:6em}
+#products{position:absolute;bottom:100vh;bottom:100svh}
+.stats{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:28px 40px;padding-block:clamp(40px,4.6vw,68px)}
+.stats b{display:block;font-size:clamp(38px,4.4vw,62px)}.stats span{display:block;margin-top:8px;color:var(--redup)}
+.katalog .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px clamp(16px,1.8vw,24px)}
+.etalase{background:linear-gradient(var(--terang) 0 86%,var(--lantai) 86%);display:flex;justify-content:center;align-items:flex-end;padding:clamp(40px,5vw,72px) 0 clamp(28px,3vw,40px);cursor:pointer}
+.pintu{position:relative;height:clamp(400px,42vw,600px);aspect-ratio:692/1634}
+.pintu .lubang{perspective:1100px;background:var(--celah)}
+.pintu>img{position:relative;width:100%;height:100%}
+.pintu.kanan{height:calc(clamp(400px,42vw,600px)*.975);margin-top:calc(clamp(400px,42vw,600px)*.025);aspect-ratio:600/1667}.kanan .lubang{inset:0;width:auto;height:auto}
+.pintu .daun{transition:transform 1.5s var(--gerak)}.pintu .daun::after{transition:opacity 1.5s var(--gerak)}
+.kanan .daun{transform-origin:100% 50%}
+.lihat .daun{transform:rotateY(24deg);--gelap:.06}.lihat.kanan .daun{transform:rotateY(-24deg)}
+@media(hover:hover){.etalase:hover .daun{transform:rotateY(48deg);--gelap:.14}.etalase:hover .kanan .daun{transform:rotateY(-48deg)}}
+.pintu.luas .daun{transform:rotateY(62deg);--gelap:.18}.pintu.kanan.luas .daun{transform:rotateY(-62deg)}
+.tag{margin-top:22px}.prod h3{font-size:clamp(28px,2.8vw,38px);margin-block:4px 12px}.prod p{color:var(--redup);max-width:36em}.prod .btn{margin-top:22px}
+.why{padding-block:clamp(80px,10vw,150px)}
+.why .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto 1fr;column-gap:clamp(32px,7vw,110px)}
+.kop{grid-column:2}.rel{grid-column:1;grid-row:1/3}.why dl{grid-column:2}
+.foto{position:sticky;top:104px;height:min(calc(100vh - 136px),660px);overflow:hidden;background:var(--terang)}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0);transform:scale(1.12);transition:clip-path .9s var(--gerak),transform 1.4s var(--gerak)}
+.foto img.on,.foto img.was{clip-path:inset(0);transform:none}
+.kop p{margin-top:20px;font-size:19px;color:var(--redup);max-width:32em}
+dl{margin-top:clamp(32px,5vw,72px)}
+dl>div{position:relative;padding-block:clamp(24px,2.8vw,38px)}
+dl>div::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:var(--tinta);transform-origin:0 0;transform:scaleX(var(--g,1));transition:transform 1.3s var(--gerak)}
+dt{font-weight:600;font-size:clamp(23px,2.3vw,32px);line-height:1.15;letter-spacing:-.025em}dd{margin-top:8px;color:var(--redup);max-width:34em}
+.akhir{background:var(--terang);padding-top:clamp(72px,9vw,130px)}
+.cta{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px clamp(32px,6vw,96px);align-items:end}
+.cta h2{font-size:clamp(40px,5.6vw,84px)}.cta p{font-size:19px;margin-bottom:28px;color:var(--redup)}
+.cols{display:grid;grid-template-columns:2fr 1fr 1.7fr;gap:36px 56px;margin-top:clamp(64px,8vw,120px);padding-top:40px;border-top:1px solid var(--garis)}
+.cols p{margin-top:20px;max-width:30em;color:var(--redup)}
+.cols h2{font-size:17px;line-height:1.4;letter-spacing:0;margin-bottom:8px}
+.cols li a{display:inline-block;padding-block:8px;text-decoration:none}.cols li a:hover{text-decoration:underline;text-underline-offset:5px}
+.end{padding-block:36px 28px;font-size:15px;color:var(--redup)}
+.dock{display:none}
+@media(max-width:860px){
+html{scroll-padding-top:60px}
+header .in{min-height:60px}.mark{height:36px}
+#menu{display:block}
+nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;align-items:stretch;gap:0;padding:0 20px 20px;background:#fff;border-bottom:1px solid var(--garis)}nav.open{display:flex}
+nav a{padding-block:15px;font-size:20px;border-bottom:1px solid var(--garis)}
+.masuk{height:235vh;height:235svh}
+.pajang{--h:44svh;--bawah:6svh;justify-content:center}
+.lantai{top:86%}
+.judul{inset:76px 0 auto}.judul>.in>*,.judul .lead{max-width:none}h1{margin-block:4px 12px;font-size:clamp(33px,9vw,60px)}.judul .lead{margin-bottom:18px;font-size:17px;line-height:1.45}
+.sampai{align-items:flex-end}.sampai .in{width:100%;margin:0;background:#fff;padding:24px var(--tepi) 26px}.sampai h2,.sampai p{max-width:none}.sampai p{margin-top:10px;font-size:17px}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cta,.cols{grid-template-columns:minmax(0,1fr)}
+.why{padding-bottom:64px}.why .in{display:block}.rel{display:contents}
+.foto{top:60px;z-index:3;height:36vh;height:36svh;margin:32px calc(-1*var(--tepi)) 0;border-bottom:12px solid #fff}
+.why dl{margin-top:0}dl>div:first-child::before{display:none}
+.cols li a{padding-block:10px}
+}
+@media(max-width:600px){
+.judul .btns{display:none}
+.pajang{--bawah:calc(72px + 4svh)}.lantai{top:calc(100% - 72px - 9svh)}
+.sampai{padding-bottom:72px;background:linear-gradient(#0000 calc(100% - 73px),#fff 0)}
+.katalog .in{grid-template-columns:minmax(0,1fr);gap:56px}
+.pintu{height:min(96vw,420px)}.pintu.kanan{height:calc(min(96vw,420px)*.975);margin-top:0}.prod .btn{width:100%}
+.dock{display:grid;grid-template-columns:1fr auto;gap:10px;position:fixed;z-index:9;inset:auto 0 0;background:#fff;border-top:1px solid var(--garis);padding:8px 12px max(8px,env(safe-area-inset-bottom))}
+.dock a{min-height:55px;padding-inline:18px;white-space:nowrap}
+.dock .tel{display:flex;align-items:center;padding-inline:24px;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--tinta);font-weight:600;text-decoration:none}
+.akhir{padding-bottom:72px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.masuk{height:200vh;height:200svh}}
+</style>
 </head>
 <body>
+<header><div class="in">
+<a class="logo" href="#hero" aria-label="Toko Kusen UPVC, ke atas"><svg class="mark" viewBox="0 0 187 48" width="171" height="44" fill="currentColor" aria-hidden="true"><path d="M1.5 0h33l-10 10h-13z"/><path d="M0 1.5l10 10V48H0z"/><path d="M36 1.5l-10 10V48h10z"/><path d="M53.3 20.5V5.1H47.7V2.3H62.4V5.1H56.8V20.5ZM70.2 20.9Q66.8 20.9 65.1 18.9Q63.5 16.9 63.5 13.5Q63.5 10.1 65.1 8.1Q66.8 6.1 70.2 6.1Q73.6 6.1 75.3 8.1Q77 10.1 77 13.5Q77 16.9 75.3 18.9Q73.6 20.9 70.2 20.9ZM70.2 18.4Q71.9 18.4 72.6 17.2Q73.4 15.9 73.4 13.5Q73.4 11.1 72.6 9.8Q71.9 8.6 70.2 8.6Q68.6 8.6 67.8 9.8Q67 11.1 67 13.5Q67 15.9 67.8 17.2Q68.6 18.4 70.2 18.4ZM79.1 20.5V1.8H82.6V12H83.7L87.8 6.5H91.5V6.6L86.6 13L92.1 20.4V20.5H88L83.7 14.6H82.6V20.5ZM99.5 20.9Q96.1 20.9 94.4 18.9Q92.7 16.9 92.7 13.5Q92.7 10.1 94.4 8.1Q96.1 6.1 99.5 6.1Q102.9 6.1 104.6 8.1Q106.2 10.1 106.2 13.5Q106.2 16.9 104.6 18.9Q102.9 20.9 99.5 20.9ZM99.5 18.4Q101.1 18.4 101.9 17.2Q102.7 15.9 102.7 13.5Q102.7 11.1 101.9 9.8Q101.1 8.6 99.5 8.6Q97.8 8.6 97.1 9.8Q96.3 11.1 96.3 13.5Q96.3 15.9 97.1 17.2Q97.8 18.4 99.5 18.4ZM113.6 20.5V2.3H117.1V9.5H118.5L123.9 2.3H127.9V2.4L121.4 10.7L128.8 20.4V20.5H124.5L118.5 12.4H117.1V20.5ZM134.9 20.9Q132.5 20.9 131.3 19.4Q130.1 17.9 130.1 15.4V6.5H133.6V14.8Q133.6 16.3 134.2 17.2Q134.7 18 135.9 18Q137.4 18 138.2 16.9Q139 15.7 139 14.1V6.5H142.4V20.5H139.3V18.4H138.8Q138.4 19.5 137.5 20.2Q136.5 20.9 134.9 20.9ZM150.6 20.9Q148.4 20.9 147 20.1Q145.6 19.4 145 18.3Q144.4 17.2 144.3 16H147.6Q147.7 16.6 148.1 17.2Q148.5 17.7 149.1 18Q149.8 18.4 150.8 18.4Q151.9 18.4 152.4 17.9Q153 17.5 153 16.9Q153 16.3 152.5 15.8Q152 15.4 151 15.1L149.3 14.5Q148.1 14.1 147.1 13.6Q146.1 13.1 145.5 12.3Q144.9 11.5 144.9 10.3Q144.9 8.4 146.3 7.3Q147.7 6.1 150.2 6.1Q152.1 6.1 153.2 6.7Q154.4 7.3 155 8.3Q155.6 9.2 155.7 10.4H152.5Q152.4 9.6 151.8 9Q151.2 8.5 150.1 8.5Q149.1 8.5 148.7 8.9Q148.2 9.3 148.2 10Q148.2 10.6 148.7 11Q149.2 11.4 150.2 11.8L151.9 12.4Q153.1 12.7 154.1 13.2Q155.1 13.7 155.6 14.5Q156.2 15.3 156.2 16.6Q156.2 18.5 154.8 19.7Q153.3 20.9 150.6 20.9ZM163.9 20.9Q160.6 20.9 158.9 18.9Q157.2 16.9 157.2 13.5Q157.2 11.2 158 9.6Q158.7 7.9 160.2 7Q161.7 6.1 163.9 6.1Q166.9 6.1 168.5 8Q170.2 9.9 170.2 13.5V14.3H160.6Q160.7 16.2 161.6 17.3Q162.4 18.4 163.9 18.4Q165 18.4 165.7 17.7Q166.4 17 166.7 16H170Q169.8 17.3 169 18.4Q168.3 19.5 167 20.2Q165.8 20.9 163.9 20.9ZM160.6 12.1H166.8Q166.7 10.4 165.9 9.5Q165.2 8.5 163.8 8.5Q162.5 8.5 161.6 9.4Q160.8 10.3 160.6 12.1ZM172.2 20.5V6.5H175.4V8.6H176Q176.4 7.5 177.3 6.8Q178.2 6.1 179.9 6.1Q182.2 6.1 183.4 7.6Q184.5 9.1 184.5 11.6V20.5H181.1V12.2Q181.1 10.7 180.5 9.8Q180 9 178.8 9Q177.3 9 176.5 10.1Q175.7 11.3 175.7 12.9V20.5ZM56.3 48.4Q52.4 48.4 50.5 46.3Q48.6 44.3 48.6 40.5V29.8H52.3V40.4Q52.3 42.8 53.2 44.1Q54.1 45.4 56.3 45.4Q58.5 45.4 59.5 44.1Q60.4 42.8 60.4 40.4V29.8H63.9V40.5Q63.9 44.3 62.1 46.3Q60.2 48.4 56.3 48.4ZM66.9 48V29.8H74.2Q77.7 29.8 79.3 31.3Q80.9 32.7 80.9 35.2Q80.9 37.7 79.3 39.2Q77.7 40.6 74.2 40.6H70.5V48ZM70.5 37.9H73.8Q75.5 37.9 76.4 37.3Q77.3 36.7 77.3 35.2Q77.3 33.8 76.4 33.1Q75.5 32.5 73.8 32.5H70.5ZM87 48 81.4 29.9V29.8H85.1L89.7 44.9H90.2L94.8 29.8H98.3V29.9L92.7 48ZM107 48.4Q103.1 48.4 101 45.9Q98.8 43.4 98.8 38.9Q98.8 34.5 100.9 32Q103.1 29.4 107 29.4Q109.4 29.4 111 30.3Q112.7 31.2 113.7 32.8Q114.6 34.3 114.8 36.4H111.2Q111 34.4 109.9 33.3Q108.8 32.2 107 32.2Q104.8 32.2 103.6 33.9Q102.5 35.7 102.5 38.9Q102.5 42.2 103.7 43.9Q104.8 45.6 107 45.6Q108.9 45.6 109.9 44.5Q111 43.3 111.2 41.4H114.8Q114.6 43.5 113.7 45Q112.7 46.6 111 47.5Q109.4 48.4 107 48.4Z"/></svg></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Utama"><a href="#products">Produk</a><a href="#why">Kelebihan</a><a href="#cta">Hubungi Kami</a><a href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20tanya%20produk%20Toko%20Kusen%20UPVC" target="_blank" rel="noopener">WhatsApp</a></nav>
+</div></header>
+<main>
+<section class="masuk" id="hero">
+<div class="panggung">
+<div class="lantai"></div>
+<div class="jendela"><div class="ruang"><picture><source media="(max-aspect-ratio:1/1)" srcset="image/web/ruang-hp.webp"><img src="image/web/ruang.webp" width="1600" height="1000" alt="Pintu kaca dengan kusen UPVC putih"></picture></div></div>
+<div class="sampai"><div class="in"><h2>Model yang Tersedia</h2><p>Pilih pintu UPVC yang sesuai dengan kebutuhan dan selera Anda.</p></div></div>
+<div class="pajang"><div class="dinding"><img src="image/web/kusen.webp" width="692" height="1634" alt=""><div class="lubang"><div class="daun"><img src="image/web/polos.webp" width="560" height="1556" alt="Pintu dan kusen UPVC putih"></div></div></div><img class="tetangga" src="image/web/kaca.webp" width="600" height="1667" alt="Pintu kaca buram dengan rangka UPVC putih"></div>
+<div class="judul"><div class="in"><p>Distributor Resmi, NTB</p>
+<h1>Kusen &amp; pintu UPVC ekonomis, kualitas terbaik di NTB &amp;&nbsp;sekitarnya</h1>
+<p class="lead">Solusi kusen dan pintu UPVC tahan lama dan harga terjangkau untuk rumah maupun proyek konstruksi Anda.</p>
+<div class="btns"><a class="btn" href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20tanya%20produk%20Toko%20Kusen%20UPVC" target="_blank" rel="noopener">WhatsApp</a><a class="more" href="#products">Lihat Produk</a></div></div></div>
+</div>
+<span id="products"></span>
+</section>
+<section id="stats" aria-label="Statistik"><div class="in stats">
+<p><b>500+</b><span>Produk Terjual</span></p><p><b>200+</b><span>Pelanggan Puas</span></p><p><b>5+</b><span>Tahun Pengalaman</span></p><p><b>1 Hari</b><span>Pengiriman Lombok</span></p>
+</div></section>
+<section class="katalog" aria-label="Produk"><div class="in">
+<article class="prod"><div class="etalase"><div class="pintu"><img src="image/web/kusen.webp" width="692" height="1634" alt="" loading="lazy"><div class="lubang"><div class="daun"><img src="image/web/polos.webp" width="560" height="1556" alt="Pintu UPVC polos putih" loading="lazy"></div></div></div></div>
+<div><p class="tag">UPVC, polos</p><h3>Pintu UPVC Polos</h3><p>Pilihan terbaik untuk UPVC modern. Terbuat dari material UPVC berkualitas tinggi yang tahan air, anti rayap, dan tidak mudah memuai. Ringan namun kokoh, mudah dibersihkan, serta tersedia dalam berbagai ukuran standar dan custom. Cocok untuk hunian, kos, hingga proyek hotel dan apartemen.</p><a class="btn" href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20memesan%20Pintu%20UPVC%20Polos%20dari%20Toko%20Kusen%20UPVC" target="_blank" rel="noopener">Pesan Sekarang</a></div></article>
+<article class="prod"><div class="etalase"><div class="pintu kanan"><div class="lubang"><div class="daun"><img src="image/web/kaca.webp" width="600" height="1667" alt="Pintu kaca buram dengan rangka UPVC putih" loading="lazy"></div></div></div></div>
+<div><p class="tag">Kaca, premium</p><h3>Pintu Kaca</h3><p>Tampilan elegan dan mewah yang menghadirkan kesan luas pada UPVC Anda. Menggunakan kaca tempered tebal yang kuat, aman, dan tahan benturan. Desain transparan atau frosted tersedia sesuai kebutuhan privasi. Ideal untuk hunian premium, villa, dan proyek komersial kelas atas.</p><a class="btn" href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20memesan%20Pintu%20Kaca%20dari%20Toko%20Kusen%20UPVC" target="_blank" rel="noopener">Pesan Sekarang</a></div></article>
+</div></section>
+<section class="why" id="why"><div class="in">
+<div class="kop"><h2>Kenapa Memilih Kami?</h2><p>Kami menghadirkan solusi kusen dan pintu UPVC terbaik dengan kualitas dan layanan yang tak tertandingi.</p></div>
+<div class="rel"><div class="foto"><img class="on" src="image/web/detail-sudut.webp" width="800" height="960" alt="Sambungan sudut rangka UPVC" loading="lazy"><img src="image/web/detail-gagang.webp" width="800" height="960" alt="Gagang dan kunci pintu kaca UPVC" loading="lazy"><img style="object-position:100% 50%" src="image/web/detail-engsel.webp" width="800" height="960" alt="Engsel pintu UPVC" loading="lazy"></div></div>
+<dl>
+<div><dt>Kualitas Terjamin</dt><dd>Material kuat, tahan air, tidak mudah rusak. Dipilih untuk ketahanan jangka panjang.</dd></div>
+<div><dt>Harga Terjangkau</dt><dd>Cocok untuk proyek besar maupun kebutuhan rumah tangga dengan anggaran bervariasi.</dd></div>
+<div><dt>Desain Modern</dt><dd>Tampilan elegan dan kekinian yang mempercantik interior rumah maupun proyek Anda.</dd></div>
+<div><dt>Tahan Lama</dt><dd>Anti rayap dan tidak lapuk. Investasi pintu yang menguntungkan untuk jangka panjang.</dd></div>
+<div><dt>Stok Selalu Ready</dt><dd>Distributor besar dengan gudang lengkap, siap kirim kapan saja sesuai kebutuhan Anda.</dd></div>
+<div><dt>Pengiriman Cepat di NTB</dt><dd>Melayani area Lombok &amp; sekitarnya dengan pengiriman cepat hanya dalam 1&nbsp;hari.</dd></div>
+</dl>
+</div></section>
+</main>
+<footer class="akhir"><div class="in">
+<div class="cta" id="cta"><h2>Siap Mendapatkan Kusen&nbsp;&amp; Pintu Terbaik?</h2>
+<div><p>Butuh kusen atau pintu UPVC berkualitas dengan harga terbaik? Hubungi kami sekarang dan dapatkan penawaran spesial!</p>
+<div class="btns"><a class="btn" href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20tanya%20produk%20Toko%20Kusen%20UPVC" target="_blank" rel="noopener">WhatsApp</a><a class="more" href="tel:+6281236829086">Telepon</a></div></div></div>
+<div class="cols"><div><svg class="mark" viewBox="0 0 187 48" width="171" height="44" fill="currentColor" aria-hidden="true"><path d="M1.5 0h33l-10 10h-13z"/><path d="M0 1.5l10 10V48H0z"/><path d="M36 1.5l-10 10V48h10z"/><path d="M53.3 20.5V5.1H47.7V2.3H62.4V5.1H56.8V20.5ZM70.2 20.9Q66.8 20.9 65.1 18.9Q63.5 16.9 63.5 13.5Q63.5 10.1 65.1 8.1Q66.8 6.1 70.2 6.1Q73.6 6.1 75.3 8.1Q77 10.1 77 13.5Q77 16.9 75.3 18.9Q73.6 20.9 70.2 20.9ZM70.2 18.4Q71.9 18.4 72.6 17.2Q73.4 15.9 73.4 13.5Q73.4 11.1 72.6 9.8Q71.9 8.6 70.2 8.6Q68.6 8.6 67.8 9.8Q67 11.1 67 13.5Q67 15.9 67.8 17.2Q68.6 18.4 70.2 18.4ZM79.1 20.5V1.8H82.6V12H83.7L87.8 6.5H91.5V6.6L86.6 13L92.1 20.4V20.5H88L83.7 14.6H82.6V20.5ZM99.5 20.9Q96.1 20.9 94.4 18.9Q92.7 16.9 92.7 13.5Q92.7 10.1 94.4 8.1Q96.1 6.1 99.5 6.1Q102.9 6.1 104.6 8.1Q106.2 10.1 106.2 13.5Q106.2 16.9 104.6 18.9Q102.9 20.9 99.5 20.9ZM99.5 18.4Q101.1 18.4 101.9 17.2Q102.7 15.9 102.7 13.5Q102.7 11.1 101.9 9.8Q101.1 8.6 99.5 8.6Q97.8 8.6 97.1 9.8Q96.3 11.1 96.3 13.5Q96.3 15.9 97.1 17.2Q97.8 18.4 99.5 18.4ZM113.6 20.5V2.3H117.1V9.5H118.5L123.9 2.3H127.9V2.4L121.4 10.7L128.8 20.4V20.5H124.5L118.5 12.4H117.1V20.5ZM134.9 20.9Q132.5 20.9 131.3 19.4Q130.1 17.9 130.1 15.4V6.5H133.6V14.8Q133.6 16.3 134.2 17.2Q134.7 18 135.9 18Q137.4 18 138.2 16.9Q139 15.7 139 14.1V6.5H142.4V20.5H139.3V18.4H138.8Q138.4 19.5 137.5 20.2Q136.5 20.9 134.9 20.9ZM150.6 20.9Q148.4 20.9 147 20.1Q145.6 19.4 145 18.3Q144.4 17.2 144.3 16H147.6Q147.7 16.6 148.1 17.2Q148.5 17.7 149.1 18Q149.8 18.4 150.8 18.4Q151.9 18.4 152.4 17.9Q153 17.5 153 16.9Q153 16.3 152.5 15.8Q152 15.4 151 15.1L149.3 14.5Q148.1 14.1 147.1 13.6Q146.1 13.1 145.5 12.3Q144.9 11.5 144.9 10.3Q144.9 8.4 146.3 7.3Q147.7 6.1 150.2 6.1Q152.1 6.1 153.2 6.7Q154.4 7.3 155 8.3Q155.6 9.2 155.7 10.4H152.5Q152.4 9.6 151.8 9Q151.2 8.5 150.1 8.5Q149.1 8.5 148.7 8.9Q148.2 9.3 148.2 10Q148.2 10.6 148.7 11Q149.2 11.4 150.2 11.8L151.9 12.4Q153.1 12.7 154.1 13.2Q155.1 13.7 155.6 14.5Q156.2 15.3 156.2 16.6Q156.2 18.5 154.8 19.7Q153.3 20.9 150.6 20.9ZM163.9 20.9Q160.6 20.9 158.9 18.9Q157.2 16.9 157.2 13.5Q157.2 11.2 158 9.6Q158.7 7.9 160.2 7Q161.7 6.1 163.9 6.1Q166.9 6.1 168.5 8Q170.2 9.9 170.2 13.5V14.3H160.6Q160.7 16.2 161.6 17.3Q162.4 18.4 163.9 18.4Q165 18.4 165.7 17.7Q166.4 17 166.7 16H170Q169.8 17.3 169 18.4Q168.3 19.5 167 20.2Q165.8 20.9 163.9 20.9ZM160.6 12.1H166.8Q166.7 10.4 165.9 9.5Q165.2 8.5 163.8 8.5Q162.5 8.5 161.6 9.4Q160.8 10.3 160.6 12.1ZM172.2 20.5V6.5H175.4V8.6H176Q176.4 7.5 177.3 6.8Q178.2 6.1 179.9 6.1Q182.2 6.1 183.4 7.6Q184.5 9.1 184.5 11.6V20.5H181.1V12.2Q181.1 10.7 180.5 9.8Q180 9 178.8 9Q177.3 9 176.5 10.1Q175.7 11.3 175.7 12.9V20.5ZM56.3 48.4Q52.4 48.4 50.5 46.3Q48.6 44.3 48.6 40.5V29.8H52.3V40.4Q52.3 42.8 53.2 44.1Q54.1 45.4 56.3 45.4Q58.5 45.4 59.5 44.1Q60.4 42.8 60.4 40.4V29.8H63.9V40.5Q63.9 44.3 62.1 46.3Q60.2 48.4 56.3 48.4ZM66.9 48V29.8H74.2Q77.7 29.8 79.3 31.3Q80.9 32.7 80.9 35.2Q80.9 37.7 79.3 39.2Q77.7 40.6 74.2 40.6H70.5V48ZM70.5 37.9H73.8Q75.5 37.9 76.4 37.3Q77.3 36.7 77.3 35.2Q77.3 33.8 76.4 33.1Q75.5 32.5 73.8 32.5H70.5ZM87 48 81.4 29.9V29.8H85.1L89.7 44.9H90.2L94.8 29.8H98.3V29.9L92.7 48ZM107 48.4Q103.1 48.4 101 45.9Q98.8 43.4 98.8 38.9Q98.8 34.5 100.9 32Q103.1 29.4 107 29.4Q109.4 29.4 111 30.3Q112.7 31.2 113.7 32.8Q114.6 34.3 114.8 36.4H111.2Q111 34.4 109.9 33.3Q108.8 32.2 107 32.2Q104.8 32.2 103.6 33.9Q102.5 35.7 102.5 38.9Q102.5 42.2 103.7 43.9Q104.8 45.6 107 45.6Q108.9 45.6 109.9 44.5Q111 43.3 111.2 41.4H114.8Q114.6 43.5 113.7 45Q112.7 46.6 111 47.5Q109.4 48.4 107 48.4Z"/></svg><p>Distributor kusen dan pintu UPVC terpercaya di NTB dengan kualitas terbaik dan harga bersaing. Melayani kebutuhan rumah &amp; proyek di seluruh Lombok dan sekitarnya.</p></div>
+<div><h2>Navigasi</h2><ul><li><a href="#products">Produk Kami</a></li><li><a href="#why">Kelebihan</a></li><li><a href="#stats">Statistik</a></li><li><a href="#cta">Hubungi Kami</a></li></ul></div>
+<div><h2>Kontak</h2><ul><li><a href="https://wa.me/6281236829086" target="_blank" rel="noopener">WhatsApp 081236829086</a></li><li><a href="tel:+6281236829086">Telepon 081236829086</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Lalu%20Mesir%20No.%20160%20Turida%20Mataram%20NTB" target="_blank" rel="noopener">Jl. Lalu Mesir No. 160 Turida, Kota Mataram, NTB</a></li><li><a href="https://www.instagram.com/economicdoor" target="_blank" rel="noopener">Instagram @economicdoor</a></li><li><a href="https://facebook.com/economydoor" target="_blank" rel="noopener">Facebook</a></li></ul></div></div>
+<p class="end">© 2026 Toko Kusen UPVC. All Rights Reserved.</p>
+</div></footer>
+<div class="dock"><a class="btn" href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20tanya%20produk%20Toko%20Kusen%20UPVC" target="_blank" rel="noopener">WhatsApp Sekarang</a><a class="tel" href="tel:+6281236829086">Telepon</a></div>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const header=$('header'),menu=$('#menu'),nav=$('#nav'),masuk=$('.masuk'),panggung=$('.panggung'),dinding=$('.dinding'),lubang=$('.lubang'),daun=$('.dinding .daun'),judul=$('.judul'),ruang=$('.ruang'),jendela=$('.jendela'),sampai=$('.sampai');
+const diam=matchMedia('(prefers-reduced-motion:reduce)');
+const setMenu=open=>{nav.classList.toggle('open',open);header.classList.toggle('buka',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'Tutup':'Menu'};
+menu.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
 
-  <!-- ═══════════════════════════════════════
-       NAVBAR
-  ═══════════════════════════════════════ -->
-  <nav id="navbar">
-    <div class="container nav-inner">
-      <a href="#hero" class="nav-logo">
-        <div class="nav-logo-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="2" width="18" height="20" rx="2"/>
-            <circle cx="15.5" cy="12" r="1.2" fill="#fff" stroke="none"/>
-            <line x1="6" y1="6" x2="18" y2="6"/>
-            <line x1="6" y1="18" x2="18" y2="18"/>
-          </svg>
-        </div>
-        Economic Door
-      </a>
+// Adegan masuk: pintu terbuka, kamera melewati kusen, sampai di ruangan berikutnya.
+const halus=t=>{t=Math.min(1,Math.max(0,t));return t*t*(3-2*t)};
+let g=null,celah=0,mulai=null,antre=false;
+const pajang=$('.pajang'),tetangga=$('.tetangga'),lantai=$('.lantai'),hp=matchMedia('(max-width:860px)');
+const ukur=()=>{const vw=panggung.clientWidth,vh=panggung.clientHeight;
+if(hp.matches){const bawah=parseFloat(getComputedStyle(pajang).paddingBottom);pajang.style.setProperty('--h',Math.max(200,Math.min(vh-bawah-judul.offsetTop-judul.offsetHeight-22,(vw-40)/.87))+'px')}else pajang.style.removeProperty('--h');
+const x=dinding.offsetLeft,y=dinding.offsetTop,w=lubang.offsetWidth,h=lubang.offsetHeight,cx=x+lubang.offsetLeft+w/2,cy=y+lubang.offsetTop+h/2;
+g={vw,vh,x,y,w,h,cx,cy,nx:tetangga.offsetLeft,ny:tetangga.offsetTop,ly:lantai.offsetTop,S:Math.max(vw/w,vh/h)*1.12,jarak:masuk.offsetHeight-vh}};
+const gambar=()=>{antre=false;
+const p=Math.min(1,Math.max(0,scrollY/g.jarak));
+const t=diam.matches?(p>.5?1:0):halus((p-.16)/.7),buka=diam.matches?.28:celah*.28+.72*halus(p/.5);
+const s=Math.exp(t*Math.log(g.S)),X=g.cx+(g.vw/2-g.cx)*t,Y=g.cy+(g.vh/2-g.cy)*t;
+const taruh=(e,x,y)=>{e.style.transform=`translate(${X+(x-g.cx)*s-x}px,${Y+(y-g.cy)*s-y}px) scale(${s})`};
+taruh(dinding,g.x,g.y);taruh(tetangga,g.nx,g.ny);lantai.style.transform=`translateY(${Y+(g.ly-g.cy)*s-g.ly}px)`;
+pajang.style.visibility=t>=1?'hidden':'';
+const a=n=>Math.max(0,n)+'px';jendela.style.clipPath=t>=1?'none':`inset(${a(Y-s*g.h/2)} ${a(g.vw-X-s*g.w/2)} ${a(g.vh-Y-s*g.h/2)} ${a(X-s*g.w/2)})`;
+daun.style.transform=`rotateY(${buka*88}deg)`;daun.style.setProperty('--gelap',buka*.3);
+const j=diam.matches?1-t:1-halus(p/.22);judul.style.opacity=j;judul.style.visibility=j<=0?'hidden':'';judul.style.transform=`translateY(${(1-j)*-40}px)`;
+ruang.style.transform=`scale(${1.18-.18*t})`;
+const k=diam.matches?t:halus((p-.7)/.2);sampai.style.opacity=k;
+header.classList.toggle('solid',p>.62)};
+const minta=()=>{if(!antre){antre=true;requestAnimationFrame(gambar)}};
+const intip=w=>{mulai??=w;const t=Math.min(1,Math.max(0,(w-mulai-500)/1700));celah=1-Math.pow(1-t,3);gambar();if(t<1)requestAnimationFrame(intip)};
+ukur();gambar();if(diam.matches)celah=1;else requestAnimationFrame(intip);
+addEventListener('scroll',minta,{passive:true});
+const ukuran=new ResizeObserver(()=>{ukur();minta()});ukuran.observe(panggung);ukuran.observe(judul);
 
-      <ul class="nav-links">
-        <li><a href="#products">Produk</a></li>
-        <li><a href="#why">Kelebihan</a></li>
-        <li><a href="#cta">Hubungi Kami</a></li>
-      </ul>
+// Pintu katalog membuka saat terlihat.
+const pintu=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('lihat',e.isIntersecting)),{threshold:.45});
+$$('.pintu').forEach(e=>{pintu.observe(e);e.parentElement.addEventListener('click',()=>e.classList.toggle('luas'))});
 
-      <div class="nav-cta">
-        <a href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20tanya%20produk%20Economy%20Door" class="btn btn-primary" target="_blank" rel="noopener">WhatsApp</a>
-      </div>
-
-      <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Mobile Navigation -->
-  <ul class="mobile-nav" id="mobileNav">
-    <li><a href="#products" class="mobile-nav-link">Produk</a></li>
-    <li><a href="#why" class="mobile-nav-link">Kelebihan</a></li>
-    <li><a href="#cta" class="mobile-nav-link">Hubungi Kami</a></li>
-    <li>
-      <a href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20tanya%20produk%20Economy%20Door" class="btn btn-primary" target="_blank" rel="noopener">WhatsApp Sekarang</a>
-    </li>
-  </ul>
-
-  <!-- ═══════════════════════════════════════
-       HERO
-  ═══════════════════════════════════════ -->
-  <section id="hero">
-    <!-- Background layers -->
-    <div class="hero-spotlight" aria-hidden="true"></div>
-    <div class="hero-scanlines" aria-hidden="true"></div>
-    <div class="hero-ghost-word" aria-hidden="true">DOOR</div>
-    <div class="hero-accent-line" aria-hidden="true"></div>
-
-    <div class="container hero-inner">
-
-      <!-- Left: Copy -->
-      <div class="hero-content reveal">
-        <div class="hero-eyebrow">
-          <span class="hero-eyebrow-rule"></span>
-          <span>Distributor Resmi · NTB</span>
-        </div>
-
-        <h1 class="hero-title">
-          <span class="hero-title-tag">Pintu UPVC Ekonomis </span>
-          <span class="hero-title-xl">KUALITAS</span>
-          <span class="hero-title-xl">TERBAIK</span>
-          <span class="hero-title-tag">di NTB &amp; Sekitarnya</span>
-        </h1>
-
-        <p class="hero-subtitle">
-          Solusi pintu UPVC tahan lama dan harga terjangkau untuk rumah maupun proyek konstruksi Anda.
-        </p>
-
-        <div class="hero-btns">
-          <a href="#products" class="btn btn-primary">Lihat Produk</a>
-          <a href="#cta" class="btn-arrow">
-            Hubungi Kami
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
-        </div>
-
-        <div class="hero-stats-strip">
-          <div class="hero-stat-item">
-            <strong>500+</strong>
-            <span>Produk Terjual</span>
-          </div>
-          <div class="hero-stat-sep"></div>
-          <div class="hero-stat-item">
-            <strong>200+</strong>
-            <span>Pelanggan Puas</span>
-          </div>
-          <div class="hero-stat-sep"></div>
-          <div class="hero-stat-item">
-            <strong>5+ Thn</strong>
-            <span>Pengalaman</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right: Real product image -->
-      <div class="hero-visual reveal" style="transition-delay:0.25s">
-        <div class="hero-img-wrap">
-          <img
-            src="image/hero-web.jpg"
-            alt="Pintu  UPVC Ekonomis"
-            width="700"
-            height="933"
-            loading="eager"
-            decoding="async"
-          />
-          <div class="hero-img-badge">
-            <div class="hero-img-badge-dot"></div>
-            <span>Stok Tersedia · Siap Kirim</span>
-          <
-        </div>
-      </div>
-    </div>
-
-    <!-- Scroll indicator -->
-    <div class="hero-scroll" aria-hidden="true">
-      <div class="hero-scroll-bar"></div>
-      <span class="hero-scroll-label">Scroll</span>
-    </div>
-  </section>
-
-  <!-- Wave -->
-  <div class="wave-divider" style="background:#09090c;">
-    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-      <path d="M0,30 C360,70 1080,-10 1440,30 L1440,60 L0,60 Z" fill="#181c27"/>
-    </svg>
-  </div>
-
-  <!-- ═══════════════════════════════════════
-       STATS
-  ═══════════════════════════════════════ -->
-  <section id="stats">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat-card reveal">
-          <span class="stat-number" data-target="500" data-suffix="+">0</span>
-          <span class="stat-label">Produk Terjual</span>
-        </div>
-        <div class="stat-card reveal" style="transition-delay:0.1s">
-          <span class="stat-number" data-target="200" data-suffix="+">0</span>
-          <span class="stat-label">Pelanggan Puas</span>
-        </div>
-        <div class="stat-card reveal" style="transition-delay:0.2s">
-          <span class="stat-number" data-target="5" data-suffix="+">0</span>
-          <span class="stat-label">Tahun Pengalaman</span>
-        </div>
-        <div class="stat-card reveal" style="transition-delay:0.3s">
-          <span class="stat-number" data-target="1" data-prefix="" data-suffix=" Hari">0</span>
-          <span class="stat-label">Pengiriman Lombok</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Wave -->
-  <div class="wave-divider" style="background:#181c27;">
-    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-      <path d="M0,20 C480,65 960,-5 1440,25 L1440,60 L0,60 Z" fill="#f4f7fb"/>
-    </svg>
-  </div>
-
-  <!-- ═══════════════════════════════════════
-       WHY CHOOSE US
-  ═══════════════════════════════════════ -->
-  <section id="why">
-    <div class="container">
-      <h2 class="section-title reveal" style="color:var(--text-dark)">Kenapa Memilih Kami?</h2>
-      <p class="section-subtitle reveal">Kami menghadirkan solusi pintu UPVC terbaik dengan kualitas dan layanan yang tak tertandingi.</p>
-
-      <div class="why-grid">
-        <div class="why-card reveal">
-          <div class="why-icon">✅</div>
-          <h3>Kualitas Terjamin</h3>
-          <p>Material kuat, tahan air, tidak mudah rusak. Dipilih untuk ketahanan jangka panjang.</p>
-        </div>
-        <div class="why-card reveal" style="transition-delay:0.1s">
-          <div class="why-icon">💰</div>
-          <h3>Harga Terjangkau</h3>
-          <p>Cocok untuk proyek besar maupun kebutuhan rumah tangga dengan anggaran bervariasi.</p>
-        </div>
-        <div class="why-card reveal" style="transition-delay:0.2s">
-          <div class="why-icon">🎨</div>
-          <h3>Desain Modern</h3>
-          <p>Tampilan elegan dan kekinian yang mempercantik interior rumah maupun proyek Anda.</p>
-        </div>
-        <div class="why-card reveal" style="transition-delay:0.3s">
-          <div class="why-icon">🛡️</div>
-          <h3>Tahan Lama</h3>
-          <p>Anti rayap dan tidak lapuk. Investasi pintu yang menguntungkan untuk jangka panjang.</p>
-        </div>
-        <div class="why-card reveal" style="transition-delay:0.4s">
-          <div class="why-icon">📦</div>
-          <h3>Stok Selalu Ready</h3>
-          <p>Distributor besar dengan gudang lengkap, siap kirim kapan saja sesuai kebutuhan Anda.</p>
-        </div>
-        <div class="why-card reveal" style="transition-delay:0.5s">
-          <div class="why-icon">🚚</div>
-          <h3>Pengiriman Cepat di NTB</h3>
-          <p>Melayani area Lombok &amp; sekitarnya dengan pengiriman cepat hanya dalam 1 hari.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Wave -->
-  <div class="wave-divider" style="background:#f4f7fb;">
-    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-      <path d="M0,40 C360,5 1080,65 1440,20 L1440,60 L0,60 Z" fill="#0f1117"/>
-    </svg>
-  </div>
-
-  <!-- ═══════════════════════════════════════
-       PRODUCTS
-  ═══════════════════════════════════════ -->
-  <section id="products">
-    <div class="container">
-      <h2 class="section-title reveal">
-        Model yang <span class="gradient-text">Tersedia</span>
-      </h2>
-      <p class="section-subtitle reveal">Pilih pintu UPVC yang sesuai dengan kebutuhan dan selera Anda.</p>
-
-      <div class="products-grid">
-        <!-- Product 1: UPVC Polos -->
-        <div class="product-card reveal">
-          <div class="product-img">
-            <img src="image/pvc/1.jpg" alt="Pintu UPVC Polos Economic Door" loading="lazy" decoding="async" />
-          </div>
-          <div class="product-body">
-            <span class="product-badge">UPVC · Polos</span>
-            <h3 class="product-name">Pintu UPVC Polos</h3>
-            <p class="product-desc">Pilihan terbaik untuk UPVC modern. Terbuat dari material UPVC berkualitas tinggi yang tahan air, anti rayap, dan tidak mudah memuai. Ringan namun kokoh, mudah dibersihkan, serta tersedia dalam berbagai ukuran standar dan custom. Cocok untuk hunian, kos, hingga proyek hotel dan apartemen.</p>
-            <a href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20memesan%20Pintu%20PVC%20Polos%20dari%20Economy%20Door" class="btn btn-primary" target="_blank" rel="noopener">Pesan Sekarang</a>
-          </div>
-        </div>
-
-        <!-- Product 2: Kaca -->
-        <div class="product-card reveal" style="transition-delay:0.15s">
-          <div class="product-img">
-            <picture>
-              <source srcset="image/kaca/1.webp" type="image/webp" />
-              <img src="image/kaca/1.jpg" alt="Pintu Kaca UPVC Economic Door" loading="lazy" decoding="async" />
-            </picture>
-          </div>
-          <div class="product-body">
-            <span class="product-badge" style="color:#38bdf8;background:rgba(56,189,248,0.12)">Kaca · Premium</span>
-            <h3 class="product-name">Pintu Kaca</h3>
-            <p class="product-desc">Tampilan elegan dan mewah yang menghadirkan kesan luas pada UPVC Anda. Menggunakan kaca tempered tebal yang kuat, aman, dan tahan benturan. Desain transparan atau frosted tersedia sesuai kebutuhan privasi. Ideal untuk hunian premium, villa, dan proyek komersial kelas atas.</p>
-            <a href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20memesan%20Pintu%20Kaca%20dari%20Economy%20Door" class="btn btn-primary" target="_blank" rel="noopener">Pesan Sekarang</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Wave -->
-  <div class="wave-divider" style="background:#0f1117;">
-    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-      <path d="M0,15 C400,60 1040,0 1440,35 L1440,60 L0,60 Z" fill="#1a2540"/>
-    </svg>
-  </div>
-
-  <!-- ═══════════════════════════════════════
-       CTA
-  ═══════════════════════════════════════ -->
-  <section id="cta">
-    <div class="container">
-      <div class="cta-inner reveal">
-        <h2 class="cta-title">
-          Siap Mendapatkan Pintu <span class="gradient-text">Terbaik?</span>
-        </h2>
-        <p class="cta-text">
-          Butuh pintu UPVC berkualitas dengan harga terbaik? Hubungi kami sekarang dan dapatkan penawaran spesial!
-        </p>
-        <div class="cta-btns">
-          <a href="https://wa.me/6281236829086?text=Halo%2C%20saya%20ingin%20tanya%20produk%20Economy%20Door" class="btn btn-wa" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-            WhatsApp
-          </a>
-          <a href="tel:+6281236829086" class="btn btn-tel">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.89 10.6 19.79 19.79 0 01.82 2a2 2 0 012-2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l.97-.97a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-            Telepon
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════
-       FOOTER
-  ═══════════════════════════════════════ -->
-  <footer id="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <!-- Brand -->
-        <div class="footer-brand">
-          <a href="#hero" class="nav-logo">
-            <div class="nav-logo-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="2" width="18" height="20" rx="2"/>
-                <circle cx="15.5" cy="12" r="1.2" fill="#fff" stroke="none"/>
-              </svg>
-            </div>
-           Economic Door
-          </a>
-          <p>Distributor pintu UPVC terpercaya di NTB dengan kualitas terbaik dan harga bersaing. Melayani kebutuhan rumah &amp; proyek di seluruh Lombok dan sekitarnya.</p>
-        </div>
-
-        <!-- Navigasi -->
-        <div>
-          <p class="footer-title">Navigasi</p>
-          <ul class="footer-links">
-            <li><a href="#products">Produk Kami</a></li>
-            <li><a href="#why">Kelebihan</a></li>
-            <li><a href="#stats">Statistik</a></li>
-            <li><a href="#cta">Hubungi Kami</a></li>
-          </ul>
-        </div>
-
-        <!-- Kontak -->
-        <div>
-          <p class="footer-title">Kontak</p>
-          <ul class="footer-links">
-            <li>
-              <a href="https://wa.me/6281236829086" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-                081236829086
-              </a>
-            </li>
-            <li>
-              <a href="tel:+6281236829086">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.89 10.6 19.79 19.79 0 01.82 2a2 2 0 012-2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l.97-.97a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-                081236829086
-              </a>
-            </li>
-            <li>
-              <a href="#">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-               Jl. Lalu Mesir No. 160 Turida, Kota Mataram, NTB
-              </a>
-            </li>
-            <li>
-              <a href="https://www.instagram.com/economicdoor" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                @economicdoor
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>© 2026 Economic Door. All Rights Reserved.</p>
-        <div class="social-links">
-          <a href="https://instagram.com/economydoor" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-          </a>
-          <a href="https://facebook.com/economydoor" class="social-link" target="_blank" rel="noopener" aria-label="Facebook">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
-          </a>
-          <a href="https://wa.me/6281236829086" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-          </a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ═══════════════════════════════════════
-       JAVASCRIPT
-  ═══════════════════════════════════════ -->
-  <script>
-    // ─── Navbar scroll effect ───────────────
-    const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-      navbar.classList.toggle('scrolled', window.scrollY > 50);
-    }, { passive: true });
-
-    // ─── Hamburger menu ─────────────────────
-    const hamburgerBtn = document.getElementById('hamburgerBtn');
-    const mobileNav = document.getElementById('mobileNav');
-
-    hamburgerBtn.addEventListener('click', () => {
-      const isOpen = mobileNav.classList.toggle('open');
-      hamburgerBtn.classList.toggle('open', isOpen);
-      hamburgerBtn.setAttribute('aria-expanded', isOpen);
-      document.body.style.overflow = isOpen ? 'hidden' : '';
-    });
-
-    document.querySelectorAll('.mobile-nav-link, .mobile-nav .btn').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileNav.classList.remove('open');
-        hamburgerBtn.classList.remove('open');
-        hamburgerBtn.setAttribute('aria-expanded', 'false');
-        document.body.style.overflow = '';
-      });
-    });
-
-    // ─── Smooth scroll for anchor links ─────
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', e => {
-        const target = document.querySelector(anchor.getAttribute('href'));
-        if (target) {
-          e.preventDefault();
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-      });
-    });
-
-    // ─── Viewport reveal animations ─────────
-    const revealEls = document.querySelectorAll('.reveal');
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-    revealEls.forEach(el => revealObserver.observe(el));
-
-    // ─── Count-up animation ──────────────────
-    function animateCounter(el) {
-      const target = parseInt(el.dataset.target, 10);
-      const suffix = el.dataset.suffix || '';
-      const duration = 1800;
-      const startTime = performance.now();
-
-      function update(currentTime) {
-        const elapsed = currentTime - startTime;
-        const progress = Math.min(elapsed / duration, 1);
-        // Ease out cubic
-        const eased = 1 - Math.pow(1 - progress, 3);
-        const current = Math.round(eased * target);
-        el.textContent = current + suffix;
-        if (progress < 1) {
-          requestAnimationFrame(update);
-        }
-      }
-      requestAnimationFrame(update);
-    }
-
-    const counterEls = document.querySelectorAll('.stat-number[data-target]');
-    const counterObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          animateCounter(entry.target);
-          counterObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.5 });
-
-    counterEls.forEach(el => counterObserver.observe(el));
-  </script>
+// Foto detail berganti mengikuti baris yang sedang dibaca.
+const baris=$$('dl>div'),foto=$$('.foto img');let kini=0;
+const garis=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.setProperty('--g',1);garis.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+baris.forEach(b=>{if(b.getBoundingClientRect().top>innerHeight)b.style.setProperty('--g',0);garis.observe(b)});
+const ganti=n=>{if(n===kini)return;foto.forEach((f,i)=>{f.classList.toggle('was',i===kini);f.classList.toggle('on',i===n);f.style.zIndex=i===n?2:i===kini?1:0});kini=n};
+const baca=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)ganti(Math.floor(baris.indexOf(e.target)/2))}),{rootMargin:matchMedia('(max-width:860px)').matches?'-62% 0px -30% 0px':'-45% 0px -45% 0px'});
+baris.forEach(b=>baca.observe(b));
+}
+</script>
 </body>
 </html>
